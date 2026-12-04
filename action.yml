@@ -14,4 +14,4 @@ inputs:
     description: 'File for Psalm’s output'
 runs:
   using: 'docker'
-  image: 'docker://ghcr.io/psalm/psalm-security-scan:7.24.1'
+  image: 'docker://ghcr.io/psalm/psalm-security-scan:7.25.1'
